@@ -1,0 +1,36 @@
+{
+  "n_est": 679,
+  "n_doc": 64,
+  "n_casos": 15,
+  "est_solicito_si": 230,
+  "est_solicito_no": 449,
+  "est_sat_media": 3.5390279823269513,
+  "est_sat_std": 1.1791675970487396,
+  "est_sat_si_media": 3.1608695652173915,
+  "est_sat_no_media": 3.732739420935412,
+  "ols_r2": 0.44641078108535237,
+  "ols_adj_r2": 0.44312538512740196,
+  "ols_f": 135.87731488043906,
+  "ols_f_p": 4.309938063823489e-85,
+  "ols_coefs": {
+    "const": 1.332977952236827,
+    "acc_num": 0.5542974563229269,
+    "cla_num": 0.3348714190075242,
+    "tiempo_num": -0.11221125751585186,
+    "sol_num": -0.31739802282061363
+  },
+  "ols_pvalues": {
+    "const": 5.22559066465796e-13,
+    "acc_num": 1.0168455930483885e-16,
+    "cla_num": 5.141941629605487e-07,
+    "tiempo_num": 1.8633252624329224e-05,
+    "sol_num": 1.4036550960655289e-05
+  },
+  "doc_disposicion_total_acuerdo": 50,
+  "doc_disposicion_acuerdo": 5,
+  "doc_disposicion_neutral": 9,
+  "casos_extemporanea": 8,
+  "casos_soporte_hoja": 15,
+  "casos_soporte_correo": 15,
+  "casos_soporte_papel": 0
+}
