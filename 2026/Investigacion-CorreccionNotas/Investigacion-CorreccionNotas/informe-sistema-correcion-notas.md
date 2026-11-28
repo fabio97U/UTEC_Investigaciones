@@ -1,7 +1,6 @@
-# INFORME TÉCNICO-FUNCIONAL DEL SISTEMA DIGITALIZADO DE CORRECCIÓN DE NOTAS
+# INFORME TÉCNICO-FUNCIONAL DEL SISTEMA DIGITALIZADO DE CORRECCIÓN DE NOTAS 2026
 ## Arquitectura del Flujo Automatizado, Trazabilidad Normativa y Fundamentación Empírica
 
-**Institución:** Universidad Tecnológica de El Salvador (UTEC)  
 **Unidades Vinculadas:** Dirección de Investigaciones / Facultad de Informática y Ciencias Aplicadas / Administración Académica  
 **Marco Normativo de Referencia:** Artículo 16 del Reglamento de Evaluación, Instructivo Académico 2026 y Acuerdo N.º 124 del MINEDUCYT  
 **Sustento Estadístico y Documental:**
